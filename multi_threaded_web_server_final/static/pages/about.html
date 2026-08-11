@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How the server works</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">ABOUT THE IMPLEMENTATION</p>
+    <h1>From raw TCP bytes to a web page</h1>
+    <p>The server reads from the TCP stream until it finds the required HTTP header terminator. It parses the request line, verifies the method and version, resolves the requested file safely, and sends a correctly formatted HTTP/1.0 response.</p>
+    <pre>GET /pages/about.html HTTP/1.0\r\n
+Host: localhost\r\n
+\r\n</pre>
+    <p><a href="/index.html">Back to the home page</a></p>
+  </main>
+</body>
+</html>

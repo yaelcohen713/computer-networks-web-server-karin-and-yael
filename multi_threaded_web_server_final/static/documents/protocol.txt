@@ -1,0 +1,5 @@
+A valid HTTP response contains:
+1. A status line
+2. Response headers
+3. A blank line written as CRLF CRLF
+4. The response body as raw bytes

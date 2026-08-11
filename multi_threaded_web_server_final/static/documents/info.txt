@@ -1,0 +1,8 @@
+SocketLab server facts
+======================
+- Protocol response format: HTTP/1.0
+- Supported method: GET
+- Concurrency model: one thread per accepted client connection
+- Static root: ./static
+- Allowed subdirectories: css, images, pages, documents
+- Persistent connections: not supported
